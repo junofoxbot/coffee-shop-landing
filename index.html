@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Ember Roast | Craft Coffee & Community</title>
+  <title>THE EMBER ROAST // CRAFT COFFEE & COMMUNITY</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -15,23 +15,18 @@
   <nav class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="#" class="logo">
-        <svg class="logo-icon" viewBox="0 0 40 40" width="40" height="40">
-          <circle cx="16" cy="22" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-          <path d="M30 14 C36 14, 38 18, 38 22 C38 26, 36 30, 30 30" fill="none" stroke="currentColor" stroke-width="2"/>
-          <path d="M10 18 Q13 10, 16 18" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
-          <path d="M16 16 Q19 8, 22 16" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
-        </svg>
-        <span>The Ember Roast</span>
+        <span class="logo-block">&lt;ER&gt;</span>
+        <span>THE EMBER ROAST</span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#location">Visit</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#contact" class="btn btn-nav">Order Now</a></li>
+        <li><a href="#menu">MENU</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#location">VISIT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="#contact" class="btn btn-nav">ORDER NOW &rarr;</a></li>
       </ul>
     </div>
   </nav>
@@ -39,89 +34,95 @@
   <!-- Hero Section -->
   <header class="hero" id="hero">
     <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <p class="hero-tagline">Est. 2019 &mdash; Small Batch, Big Flavor</p>
-      <h1>Coffee crafted<br><em>with intention.</em></h1>
+      <div class="hero-label">[ EST. 2019 &mdash; SMALL BATCH, BIG FLAVOR ]</div>
+      <h1>COFFEE<br>CRAFTED<br><span class="hero-accent">WITH<br>INTENTION.</span></h1>
       <p class="hero-sub">Every cup tells a story. From ethically sourced beans to your first sip, we obsess over every detail so you don't have to.</p>
       <div class="hero-actions">
-        <a href="#menu" class="btn btn-primary">Explore the Menu</a>
-        <a href="#about" class="btn btn-outline">Our Story</a>
+        <a href="#menu" class="btn btn-primary">EXPLORE THE MENU &darr;</a>
+        <a href="#about" class="btn btn-outline">OUR STORY &rarr;</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-number" data-target="12">0</span>
-          <span class="stat-label">Single Origins</span>
+          <span class="stat-label">SINGLE ORIGINS</span>
         </div>
         <div class="stat">
           <span class="stat-number" data-target="4">0</span>
-          <span class="stat-label">House Blends</span>
+          <span class="stat-label">HOUSE BLENDS</span>
         </div>
         <div class="stat">
           <span class="stat-number" data-target="2847">0</span>
-          <span class="stat-label">Happy Regulars</span>
+          <span class="stat-label">HAPPY REGULARS</span>
         </div>
       </div>
     </div>
     <a href="#menu" class="scroll-indicator" aria-label="Scroll down">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
         <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
       </svg>
     </a>
   </header>
 
+  <!-- Marquee Banner -->
+  <div class="marquee-banner">
+    <div class="marquee-track">
+      <span>FRESH ROASTED DAILY &bull; ETHICALLY SOURCED &bull; SMALL BATCH &bull; NO COMPROMISE &bull; FRESH ROASTED DAILY &bull; ETHICALLY SOURCED &bull; SMALL BATCH &bull; NO COMPROMISE &bull; FRESH ROASTED DAILY &bull; ETHICALLY SOURCED &bull; SMALL BATCH &bull; NO COMPROMISE &bull;</span>
+    </div>
+  </div>
+
   <!-- Menu Section -->
   <section class="menu-section" id="menu">
     <div class="container">
       <div class="section-header">
-        <p class="section-tag">What We Serve</p>
-        <h2>Our Menu</h2>
+        <div class="section-tag">[ WHAT WE SERVE ]</div>
+        <h2>OUR MENU</h2>
         <p class="section-desc">Carefully curated drinks and bites, made fresh daily with locally sourced ingredients.</p>
       </div>
 
       <div class="menu-tabs">
-        <button class="menu-tab active" data-category="coffee">Coffee</button>
-        <button class="menu-tab" data-category="specialty">Specialty</button>
-        <button class="menu-tab" data-category="food">Food & Pastries</button>
+        <button class="menu-tab active" data-category="coffee">COFFEE</button>
+        <button class="menu-tab" data-category="specialty">SPECIALTY</button>
+        <button class="menu-tab" data-category="food">FOOD & PASTRIES</button>
       </div>
 
       <div class="menu-grid" id="menuGrid">
         <!-- Coffee items -->
         <div class="menu-card" data-category="coffee">
-          <div class="menu-card-img" style="background-color: #3d2c1e;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="32" cy="44" r="20" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M52 32 C60 32, 64 38, 64 44 C64 50, 60 56, 52 56" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M22 38 Q27 26, 32 38" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><path d="M30 36 Q35 24, 40 36" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="32" cy="44" r="20" fill="none" stroke="currentColor" stroke-width="3"/><path d="M52 32 C60 32, 64 38, 64 44 C64 50, 60 56, 52 56" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 38 Q27 26, 32 38" fill="none" stroke="currentColor" stroke-width="2" opacity="0.7"/><path d="M30 36 Q35 24, 40 36" fill="none" stroke="currentColor" stroke-width="2" opacity="0.7"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>House Espresso</h3>
+              <h3>HOUSE ESPRESSO</h3>
               <span class="price">$3.50</span>
             </div>
             <p>Rich, full-bodied double shot with notes of dark chocolate and toasted almond.</p>
-            <span class="menu-badge">Best Seller</span>
+            <span class="menu-badge">BEST SELLER</span>
           </div>
         </div>
 
         <div class="menu-card" data-category="coffee">
-          <div class="menu-card-img" style="background-color: #4a3728;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="20" y="30" width="40" height="30" rx="4" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M24 30 L24 26 Q24 22, 28 22 L52 22 Q56 22, 56 26 L56 30" fill="none" stroke="#c89f6a" stroke-width="2"/><ellipse cx="40" cy="45" rx="12" ry="6" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="20" y="30" width="40" height="30" rx="0" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 30 L24 26 Q24 22, 28 22 L52 22 Q56 22, 56 26 L56 30" fill="none" stroke="currentColor" stroke-width="3"/><ellipse cx="40" cy="45" rx="12" ry="6" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Pour Over</h3>
+              <h3>POUR OVER</h3>
               <span class="price">$5.00</span>
             </div>
             <p>Hand-poured single origin, rotated weekly. Ask your barista for today's selection.</p>
-            <span class="menu-badge">Staff Pick</span>
+            <span class="menu-badge">STAFF PICK</span>
           </div>
         </div>
 
         <div class="menu-card" data-category="coffee">
-          <div class="menu-card-img" style="background-color: #5a4233;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M25 55 Q25 35, 40 35 Q55 35, 55 55" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="22" y1="55" x2="58" y2="55" stroke="#c89f6a" stroke-width="2"/><circle cx="40" cy="46" r="4" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><path d="M34 28 Q37 20, 40 28" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/><path d="M40 26 Q43 18, 46 26" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M25 55 Q25 35, 40 35 Q55 35, 55 55" fill="none" stroke="currentColor" stroke-width="3"/><line x1="22" y1="55" x2="58" y2="55" stroke="currentColor" stroke-width="3"/><circle cx="40" cy="46" r="4" fill="none" stroke="currentColor" stroke-width="2" opacity="0.7"/><path d="M34 28 Q37 20, 40 28" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/><path d="M40 26 Q43 18, 46 26" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Cappuccino</h3>
+              <h3>CAPPUCCINO</h3>
               <span class="price">$4.75</span>
             </div>
             <p>Velvety steamed milk over our house espresso, finished with delicate latte art.</p>
@@ -129,12 +130,12 @@
         </div>
 
         <div class="menu-card" data-category="coffee">
-          <div class="menu-card-img" style="background-color: #3a2a1c;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="28" width="32" height="36" rx="3" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M56 36 C62 36, 64 42, 64 46 C64 50, 62 56, 56 56" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="32" y1="44" x2="48" y2="44" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="28" width="32" height="36" rx="0" fill="none" stroke="currentColor" stroke-width="3"/><path d="M56 36 C62 36, 64 42, 64 46 C64 50, 62 56, 56 56" fill="none" stroke="currentColor" stroke-width="3"/><line x1="32" y1="44" x2="48" y2="44" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Cold Brew</h3>
+              <h3>COLD BREW</h3>
               <span class="price">$5.25</span>
             </div>
             <p>Steeped 18 hours for a smooth, low-acid brew. Served over ice or with nitro.</p>
@@ -143,40 +144,40 @@
 
         <!-- Specialty items -->
         <div class="menu-card" data-category="specialty">
-          <div class="menu-card-img" style="background-color: #5c3d2e;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="30" width="32" height="32" rx="4" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M30 42 Q40 34, 50 42 Q40 50, 30 42" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><path d="M36 24 Q38 18, 40 24" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/><path d="M42 22 Q44 16, 46 22" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="30" width="32" height="32" rx="0" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 42 Q40 34, 50 42 Q40 50, 30 42" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><path d="M36 24 Q38 18, 40 24" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/><path d="M42 22 Q44 16, 46 22" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Lavender Latte</h3>
+              <h3>LAVENDER LATTE</h3>
               <span class="price">$6.00</span>
             </div>
             <p>House-made lavender syrup, oat milk, and a double shot of our signature blend.</p>
-            <span class="menu-badge">Seasonal</span>
+            <span class="menu-badge">SEASONAL</span>
           </div>
         </div>
 
         <div class="menu-card" data-category="specialty">
-          <div class="menu-card-img" style="background-color: #4e3525;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M28 56 L28 32 Q28 28, 32 28 L48 28 Q52 28, 52 32 L52 56" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="28" y1="40" x2="52" y2="40" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/><circle cx="40" cy="48" r="5" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M28 56 L28 32 Q28 28, 32 28 L48 28 Q52 28, 52 32 L52 56" fill="none" stroke="currentColor" stroke-width="3"/><line x1="28" y1="40" x2="52" y2="40" stroke="currentColor" stroke-width="2" opacity="0.5"/><circle cx="40" cy="48" r="5" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Ember Mocha</h3>
+              <h3>EMBER MOCHA</h3>
               <span class="price">$5.75</span>
             </div>
             <p>Belgian dark chocolate, cayenne, and espresso. Our signature spicy-sweet creation.</p>
-            <span class="menu-badge">House Special</span>
+            <span class="menu-badge">HOUSE SPECIAL</span>
           </div>
         </div>
 
         <div class="menu-card" data-category="specialty">
-          <div class="menu-card-img" style="background-color: #6b4d3a;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M26 55 Q26 30, 40 30 Q54 30, 54 55" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="24" y1="55" x2="56" y2="55" stroke="#c89f6a" stroke-width="2"/><ellipse cx="40" cy="40" rx="3" ry="6" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><path d="M26 55 Q26 30, 40 30 Q54 30, 54 55" fill="none" stroke="currentColor" stroke-width="3"/><line x1="24" y1="55" x2="56" y2="55" stroke="currentColor" stroke-width="3"/><ellipse cx="40" cy="40" rx="3" ry="6" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Matcha Honey</h3>
+              <h3>MATCHA HONEY</h3>
               <span class="price">$5.50</span>
             </div>
             <p>Ceremonial-grade matcha whisked with local wildflower honey and your choice of milk.</p>
@@ -184,12 +185,12 @@
         </div>
 
         <div class="menu-card" data-category="specialty">
-          <div class="menu-card-img" style="background-color: #443022;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="40" cy="44" r="16" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M34 44 Q37 38, 40 44 Q43 38, 46 44" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><line x1="40" y1="28" x2="40" y2="24" stroke="#c89f6a" stroke-width="2"/><line x1="28" y1="32" x2="26" y2="28" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><line x1="52" y1="32" x2="54" y2="28" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="40" cy="44" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M34 44 Q37 38, 40 44 Q43 38, 46 44" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><line x1="40" y1="28" x2="40" y2="24" stroke="currentColor" stroke-width="3"/><line x1="28" y1="32" x2="26" y2="28" stroke="currentColor" stroke-width="2" opacity="0.6"/><line x1="52" y1="32" x2="54" y2="28" stroke="currentColor" stroke-width="2" opacity="0.6"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Chai Cortado</h3>
+              <h3>CHAI CORTADO</h3>
               <span class="price">$5.25</span>
             </div>
             <p>House-spiced chai concentrate with a shot of espresso and a touch of steamed milk.</p>
@@ -198,26 +199,26 @@
 
         <!-- Food items -->
         <div class="menu-card" data-category="food">
-          <div class="menu-card-img" style="background-color: #6a5040;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><ellipse cx="40" cy="46" rx="20" ry="10" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M22 42 Q22 34, 40 34 Q58 34, 58 42" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="34" y1="40" x2="46" y2="40" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><ellipse cx="40" cy="46" rx="20" ry="10" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 42 Q22 34, 40 34 Q58 34, 58 42" fill="none" stroke="currentColor" stroke-width="3"/><line x1="34" y1="40" x2="46" y2="40" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Avocado Toast</h3>
+              <h3>AVOCADO TOAST</h3>
               <span class="price">$9.50</span>
             </div>
             <p>Sourdough, smashed avocado, everything seasoning, pickled onion, microgreens.</p>
-            <span class="menu-badge">Popular</span>
+            <span class="menu-badge">POPULAR</span>
           </div>
         </div>
 
         <div class="menu-card" data-category="food">
-          <div class="menu-card-img" style="background-color: #5e4535;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="40" cy="44" r="18" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M32 40 Q36 36, 40 40 Q44 36, 48 40" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><path d="M34 46 Q37 42, 40 46 Q43 42, 46 46" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><circle cx="40" cy="44" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 40 Q36 36, 40 40 Q44 36, 48 40" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><path d="M34 46 Q37 42, 40 46 Q43 42, 46 46" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Butter Croissant</h3>
+              <h3>BUTTER CROISSANT</h3>
               <span class="price">$4.25</span>
             </div>
             <p>Flaky, golden, baked fresh every morning by our partner bakery down the street.</p>
@@ -225,12 +226,12 @@
         </div>
 
         <div class="menu-card" data-category="food">
-          <div class="menu-card-img" style="background-color: #524030;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="26" y="34" width="28" height="22" rx="4" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M30 34 L30 30 Q30 26, 34 26 L46 26 Q50 26, 50 30 L50 34" fill="none" stroke="#c89f6a" stroke-width="2"/><line x1="32" y1="42" x2="48" y2="42" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/><line x1="32" y1="48" x2="44" y2="48" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="26" y="34" width="28" height="22" rx="0" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 34 L30 30 Q30 26, 34 26 L46 26 Q50 26, 50 30 L50 34" fill="none" stroke="currentColor" stroke-width="3"/><line x1="32" y1="42" x2="48" y2="42" stroke="currentColor" stroke-width="2" opacity="0.5"/><line x1="32" y1="48" x2="44" y2="48" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Granola Bowl</h3>
+              <h3>GRANOLA BOWL</h3>
               <span class="price">$8.00</span>
             </div>
             <p>House-made granola, Greek yogurt, seasonal fruit, local honey drizzle.</p>
@@ -238,12 +239,12 @@
         </div>
 
         <div class="menu-card" data-category="food">
-          <div class="menu-card-img" style="background-color: #4a3828;">
-            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="32" width="32" height="24" rx="6" fill="none" stroke="#c89f6a" stroke-width="2"/><path d="M28 38 Q40 30, 52 38" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.5"/><circle cx="40" cy="44" r="3" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.4"/></svg>
+          <div class="menu-card-img">
+            <svg viewBox="0 0 80 80" width="60" height="60"><rect x="24" y="32" width="32" height="24" rx="0" fill="none" stroke="currentColor" stroke-width="3"/><path d="M28 38 Q40 30, 52 38" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><circle cx="40" cy="44" r="3" fill="none" stroke="currentColor" stroke-width="2" opacity="0.5"/></svg>
           </div>
           <div class="menu-card-body">
             <div class="menu-card-top">
-              <h3>Banana Bread</h3>
+              <h3>BANANA BREAD</h3>
               <span class="price">$4.50</span>
             </div>
             <p>Warm, walnut-studded banana bread. Add a schmear of cream cheese for $1.</p>
@@ -260,58 +261,58 @@
         <div class="about-images">
           <div class="about-img about-img-1" role="img" aria-label="Coffee beans being roasted">
             <svg viewBox="0 0 400 300" width="100%" height="100%">
-              <rect width="400" height="300" fill="#3d2c1e"/>
-              <circle cx="120" cy="150" r="30" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.3"/>
-              <circle cx="200" cy="120" r="25" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.25"/>
-              <circle cx="280" cy="160" r="28" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.2"/>
-              <circle cx="160" cy="200" r="22" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.25"/>
-              <circle cx="250" cy="220" r="26" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.2"/>
-              <path d="M100 80 Q200 40, 300 80" fill="none" stroke="#c89f6a" stroke-width="1" opacity="0.15"/>
-              <path d="M80 250 Q200 280, 320 250" fill="none" stroke="#c89f6a" stroke-width="1" opacity="0.15"/>
-              <text x="200" y="155" text-anchor="middle" fill="#c89f6a" font-family="Playfair Display, serif" font-size="18" opacity="0.6">Roasted with care</text>
+              <rect width="400" height="300" fill="#1a1a1a"/>
+              <rect x="20" y="20" width="360" height="260" fill="none" stroke="#39ff14" stroke-width="2" stroke-dasharray="8 4"/>
+              <circle cx="120" cy="150" r="30" fill="none" stroke="#39ff14" stroke-width="3" opacity="0.5"/>
+              <circle cx="200" cy="120" r="25" fill="none" stroke="#ff006e" stroke-width="3" opacity="0.4"/>
+              <circle cx="280" cy="160" r="28" fill="none" stroke="#00f0ff" stroke-width="3" opacity="0.4"/>
+              <circle cx="160" cy="200" r="22" fill="none" stroke="#ffe600" stroke-width="3" opacity="0.4"/>
+              <circle cx="250" cy="220" r="26" fill="none" stroke="#39ff14" stroke-width="3" opacity="0.3"/>
+              <text x="200" y="155" text-anchor="middle" fill="#39ff14" font-family="Space Mono, monospace" font-size="16" font-weight="700">ROASTED WITH CARE</text>
             </svg>
           </div>
           <div class="about-img about-img-2" role="img" aria-label="Barista crafting latte art">
             <svg viewBox="0 0 300 400" width="100%" height="100%">
-              <rect width="300" height="400" fill="#4a3728"/>
-              <circle cx="150" cy="200" r="60" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.2"/>
-              <path d="M120 200 Q135 170, 150 200 Q165 170, 180 200" fill="none" stroke="#c89f6a" stroke-width="2" opacity="0.3"/>
-              <path d="M130 210 Q140 195, 150 210 Q160 195, 170 210" fill="none" stroke="#c89f6a" stroke-width="1.5" opacity="0.25"/>
-              <text x="150" y="300" text-anchor="middle" fill="#c89f6a" font-family="Playfair Display, serif" font-size="16" opacity="0.6">Poured with love</text>
+              <rect width="300" height="400" fill="#1a1a1a"/>
+              <rect x="15" y="15" width="270" height="370" fill="none" stroke="#ff006e" stroke-width="2" stroke-dasharray="8 4"/>
+              <circle cx="150" cy="200" r="60" fill="none" stroke="#ff006e" stroke-width="3" opacity="0.3"/>
+              <path d="M120 200 Q135 170, 150 200 Q165 170, 180 200" fill="none" stroke="#00f0ff" stroke-width="3" opacity="0.5"/>
+              <path d="M130 210 Q140 195, 150 210 Q160 195, 170 210" fill="none" stroke="#ffe600" stroke-width="2" opacity="0.4"/>
+              <text x="150" y="310" text-anchor="middle" fill="#ff006e" font-family="Space Mono, monospace" font-size="14" font-weight="700">POURED WITH LOVE</text>
             </svg>
           </div>
         </div>
         <div class="about-content">
-          <p class="section-tag">Our Story</p>
-          <h2>Born from a love of<br>great coffee.</h2>
+          <div class="section-tag">[ OUR STORY ]</div>
+          <h2>BORN FROM A LOVE OF<br>GREAT COFFEE.</h2>
           <p class="about-lead">What started as a tiny pop-up at the local farmers market in 2019 has grown into a neighborhood gathering place where coffee is more than a drink&mdash;it&rsquo;s a ritual.</p>
           <p>We source our beans directly from small farms in Colombia, Ethiopia, and Guatemala, paying well above fair-trade minimums. Every batch is roasted in-house in small quantities to ensure peak flavor and freshness.</p>
           <p>But The Ember Roast is about more than just coffee. It's about the conversation that happens over a shared table, the creative spark that hits during a quiet morning, and the warmth of a space that feels like home.</p>
           <div class="about-values">
             <div class="value">
               <div class="value-icon">
-                <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 4 L20 12 L28 14 L22 20 L24 28 L16 24 L8 28 L10 20 L4 14 L12 12 Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 4 L20 12 L28 14 L22 20 L24 28 L16 24 L8 28 L10 20 L4 14 L12 12 Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               </div>
               <div>
-                <h4>Quality First</h4>
+                <h4>QUALITY FIRST</h4>
                 <p>Specialty-grade beans, scored 84+</p>
               </div>
             </div>
             <div class="value">
               <div class="value-icon">
-                <svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 16 Q13 8, 16 16 Q19 8, 22 16" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 16 Q13 8, 16 16 Q19 8, 22 16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               </div>
               <div>
-                <h4>Ethically Sourced</h4>
+                <h4>ETHICALLY SOURCED</h4>
                 <p>Direct trade, above fair-trade prices</p>
               </div>
             </div>
             <div class="value">
               <div class="value-icon">
-                <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 6 C16 6, 6 12, 6 20 C6 26, 10 30, 16 30 C22 30, 26 26, 26 20 C26 12, 16 6, 16 6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 14 L16 24" stroke="currentColor" stroke-width="1.5"/><path d="M16 18 L20 16" stroke="currentColor" stroke-width="1.5"/></svg>
+                <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 6 C16 6, 6 12, 6 20 C6 26, 10 30, 16 30 C22 30, 26 26, 26 20 C26 12, 16 6, 16 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 14 L16 24" stroke="currentColor" stroke-width="2"/><path d="M16 18 L20 16" stroke="currentColor" stroke-width="2"/></svg>
               </div>
               <div>
-                <h4>Eco Conscious</h4>
+                <h4>ECO CONSCIOUS</h4>
                 <p>Compostable cups, zero-waste goal</p>
               </div>
             </div>
@@ -325,14 +326,11 @@
   <section class="testimonial-section">
     <div class="container">
       <div class="testimonial">
-        <svg class="quote-icon" viewBox="0 0 40 32" width="40" height="32">
-          <path d="M0 20 L0 32 L12 32 L12 20 L6 20 C6 12, 10 8, 16 6 L12 0 C4 4, 0 10, 0 20Z" fill="currentColor"/>
-          <path d="M22 20 L22 32 L34 32 L34 20 L28 20 C28 12, 32 8, 38 6 L34 0 C26 4, 22 10, 22 20Z" fill="currentColor"/>
-        </svg>
+        <div class="quote-icon">&ldquo;</div>
         <blockquote>
-          &ldquo;The Ember Roast isn't just a coffee shop. It's where I wrote my thesis, had my first date with my partner, and where I go every single morning to start my day right. The pour over here ruined all other coffee for me.&rdquo;
+          THE EMBER ROAST ISN'T JUST A COFFEE SHOP. IT'S WHERE I WROTE MY THESIS, HAD MY FIRST DATE WITH MY PARTNER, AND WHERE I GO EVERY SINGLE MORNING TO START MY DAY RIGHT. THE POUR OVER HERE RUINED ALL OTHER COFFEE FOR ME.
         </blockquote>
-        <cite>&mdash; Sarah M., Regular since Day One</cite>
+        <cite>&mdash; SARAH M. // REGULAR SINCE DAY ONE</cite>
       </div>
     </div>
   </section>
@@ -341,49 +339,48 @@
   <section class="location-section" id="location">
     <div class="container">
       <div class="section-header">
-        <p class="section-tag">Come Say Hi</p>
-        <h2>Visit Us</h2>
+        <div class="section-tag">[ COME SAY HI ]</div>
+        <h2>VISIT US</h2>
       </div>
       <div class="location-grid">
         <div class="location-map" role="img" aria-label="Map showing our location">
           <svg viewBox="0 0 600 400" width="100%" height="100%">
-            <rect width="600" height="400" fill="#2a1f14"/>
-            <!-- Stylized map grid -->
-            <line x1="0" y1="100" x2="600" y2="100" stroke="#3d2c1e" stroke-width="1"/>
-            <line x1="0" y1="200" x2="600" y2="200" stroke="#3d2c1e" stroke-width="1"/>
-            <line x1="0" y1="300" x2="600" y2="300" stroke="#3d2c1e" stroke-width="1"/>
-            <line x1="150" y1="0" x2="150" y2="400" stroke="#3d2c1e" stroke-width="1"/>
-            <line x1="300" y1="0" x2="300" y2="400" stroke="#3d2c1e" stroke-width="1"/>
-            <line x1="450" y1="0" x2="450" y2="400" stroke="#3d2c1e" stroke-width="1"/>
+            <rect width="600" height="400" fill="#0a0a0a"/>
+            <!-- Grid -->
+            <line x1="0" y1="100" x2="600" y2="100" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
+            <line x1="0" y1="200" x2="600" y2="200" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
+            <line x1="0" y1="300" x2="600" y2="300" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
+            <line x1="150" y1="0" x2="150" y2="400" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
+            <line x1="300" y1="0" x2="300" y2="400" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
+            <line x1="450" y1="0" x2="450" y2="400" stroke="#39ff14" stroke-width="1" opacity="0.15"/>
             <!-- Streets -->
-            <line x1="0" y1="200" x2="600" y2="200" stroke="#5a4233" stroke-width="6"/>
-            <line x1="300" y1="0" x2="300" y2="400" stroke="#5a4233" stroke-width="6"/>
-            <line x1="100" y1="0" x2="500" y2="400" stroke="#4a3728" stroke-width="3"/>
+            <line x1="0" y1="200" x2="600" y2="200" stroke="#39ff14" stroke-width="4" opacity="0.3"/>
+            <line x1="300" y1="0" x2="300" y2="400" stroke="#ff006e" stroke-width="4" opacity="0.3"/>
+            <line x1="100" y1="0" x2="500" y2="400" stroke="#00f0ff" stroke-width="2" opacity="0.2"/>
             <!-- Location pin -->
-            <circle cx="300" cy="180" r="30" fill="#c89f6a" opacity="0.15"/>
-            <circle cx="300" cy="180" r="18" fill="#c89f6a" opacity="0.2"/>
-            <path d="M300 165 C294 165, 288 170, 288 177 C288 188, 300 198, 300 198 C300 198, 312 188, 312 177 C312 170, 306 165, 300 165" fill="#c89f6a"/>
-            <circle cx="300" cy="176" r="5" fill="#2a1f14"/>
-            <text x="300" y="240" text-anchor="middle" fill="#c89f6a" font-family="Inter, sans-serif" font-size="13" opacity="0.8">742 Oakwood Avenue</text>
-            <text x="300" y="260" text-anchor="middle" fill="#c89f6a" font-family="Inter, sans-serif" font-size="11" opacity="0.5">Portland, OR 97205</text>
+            <rect x="270" y="150" width="60" height="60" fill="#39ff14" opacity="0.15"/>
+            <rect x="280" y="160" width="40" height="40" fill="#39ff14" opacity="0.3"/>
+            <rect x="292" y="172" width="16" height="16" fill="#39ff14"/>
+            <text x="300" y="240" text-anchor="middle" fill="#39ff14" font-family="Space Mono, monospace" font-size="13" font-weight="700">742 OAKWOOD AVE</text>
+            <text x="300" y="260" text-anchor="middle" fill="#39ff14" font-family="Space Mono, monospace" font-size="11" opacity="0.6">PORTLAND, OR 97205</text>
           </svg>
         </div>
         <div class="location-info">
           <div class="info-card">
             <div class="info-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8 2 5 5 5 9c0 7 7 13 7 13s7-6 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="3"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 7 7 13 7 13s7-6 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="3"/></svg>
             </div>
             <div>
-              <h3>Address</h3>
+              <h3>ADDRESS</h3>
               <p>742 Oakwood Avenue<br>Portland, OR 97205</p>
             </div>
           </div>
           <div class="info-card">
             <div class="info-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
             </div>
             <div>
-              <h3>Hours</h3>
+              <h3>HOURS</h3>
               <div class="hours-grid">
                 <span>Mon &ndash; Fri</span><span>6:30 AM &ndash; 7:00 PM</span>
                 <span>Saturday</span><span>7:00 AM &ndash; 8:00 PM</span>
@@ -393,23 +390,23 @@
           </div>
           <div class="info-card">
             <div class="info-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92V19a2 2 0 01-2.18 2A19.79 19.79 0 013 4.18 2 2 0 015 2h2.09a2 2 0 012 1.72c.13.81.36 1.6.68 2.34a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.74.32 1.53.55 2.34.68a2 2 0 011.72 2z"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92V19a2 2 0 01-2.18 2A19.79 19.79 0 013 4.18 2 2 0 015 2h2.09a2 2 0 012 1.72c.13.81.36 1.6.68 2.34a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.74.32 1.53.55 2.34.68a2 2 0 011.72 2z"/></svg>
             </div>
             <div>
-              <h3>Contact</h3>
+              <h3>CONTACT</h3>
               <p>(503) 555-0174<br>hello@theemberroast.com</p>
             </div>
           </div>
           <div class="info-card">
             <div class="info-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="0"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
             </div>
             <div>
-              <h3>Social</h3>
+              <h3>SOCIAL</h3>
               <div class="social-links">
-                <a href="#" aria-label="Instagram">Instagram</a>
-                <a href="#" aria-label="Twitter">Twitter</a>
-                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">INSTAGRAM</a>
+                <a href="#" aria-label="Twitter">TWITTER</a>
+                <a href="#" aria-label="Facebook">FACEBOOK</a>
               </div>
             </div>
           </div>
@@ -423,24 +420,24 @@
     <div class="container">
       <div class="contact-grid">
         <div class="contact-info">
-          <p class="section-tag">Get in Touch</p>
-          <h2>Let's talk<br>over coffee.</h2>
+          <div class="section-tag">[ GET IN TOUCH ]</div>
+          <h2>LET'S TALK<br>OVER COFFEE.</h2>
           <p>Whether you're interested in catering, hosting an event in our space, or just want to say hello&mdash;we'd love to hear from you.</p>
           <div class="contact-perks">
             <div class="perk">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              <span class="perk-check">[X]</span>
               <span>Private event space available</span>
             </div>
             <div class="perk">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              <span class="perk-check">[X]</span>
               <span>Catering for 10&ndash;200 guests</span>
             </div>
             <div class="perk">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              <span class="perk-check">[X]</span>
               <span>Wholesale partnerships</span>
             </div>
             <div class="perk">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              <span class="perk-check">[X]</span>
               <span>We respond within 24 hours</span>
             </div>
           </div>
@@ -448,16 +445,16 @@
         <form class="contact-form" id="contactForm">
           <div class="form-row">
             <div class="form-group">
-              <label for="name">Name</label>
+              <label for="name">NAME_</label>
               <input type="text" id="name" name="name" placeholder="Your name" required>
             </div>
             <div class="form-group">
-              <label for="email">Email</label>
+              <label for="email">EMAIL_</label>
               <input type="email" id="email" name="email" placeholder="you@example.com" required>
             </div>
           </div>
           <div class="form-group">
-            <label for="subject">Subject</label>
+            <label for="subject">SUBJECT_</label>
             <select id="subject" name="subject" required>
               <option value="" disabled selected>What's this about?</option>
               <option value="general">General Inquiry</option>
@@ -468,15 +465,14 @@
             </select>
           </div>
           <div class="form-group">
-            <label for="message">Message</label>
+            <label for="message">MESSAGE_</label>
             <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <span>SEND MESSAGE &rarr;</span>
           </button>
           <div class="form-success" id="formSuccess">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>
+            <span class="success-check">[OK]</span>
             <p>Thanks for reaching out! We'll get back to you within 24 hours.</p>
           </div>
         </form>
@@ -490,42 +486,35 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#" class="logo">
-            <svg class="logo-icon" viewBox="0 0 40 40" width="36" height="36">
-              <circle cx="16" cy="22" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-              <path d="M30 14 C36 14, 38 18, 38 22 C38 26, 36 30, 30 30" fill="none" stroke="currentColor" stroke-width="2"/>
-              <path d="M10 18 Q13 10, 16 18" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
-              <path d="M16 16 Q19 8, 22 16" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
-            </svg>
-            <span>The Ember Roast</span>
+            <span class="logo-block">&lt;ER&gt;</span>
+            <span>THE EMBER ROAST</span>
           </a>
           <p>Small batch coffee, roasted in-house, served with heart.</p>
         </div>
         <div class="footer-links">
-          <h4>Quick Links</h4>
+          <h4>// QUICK LINKS</h4>
           <a href="#menu">Menu</a>
           <a href="#about">Our Story</a>
           <a href="#location">Visit Us</a>
           <a href="#contact">Contact</a>
         </div>
         <div class="footer-links">
-          <h4>Legal</h4>
+          <h4>// LEGAL</h4>
           <a href="#">Privacy Policy</a>
           <a href="#">Terms of Service</a>
           <a href="#">Accessibility</a>
         </div>
         <div class="footer-newsletter">
-          <h4>Stay Caffeinated</h4>
+          <h4>// STAY CAFFEINATED</h4>
           <p>Get updates on new roasts, events, and the occasional free drink.</p>
           <form class="newsletter-form" id="newsletterForm">
-            <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
-            <button type="submit" aria-label="Subscribe">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
+            <input type="email" placeholder="YOUR EMAIL" required aria-label="Email for newsletter">
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
           </form>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 The Ember Roast. All rights reserved. Made with warmth in Portland.</p>
+        <p>&copy; 2026 THE EMBER ROAST. ALL RIGHTS RESERVED. MADE WITH GRIT IN PORTLAND.</p>
       </div>
     </div>
   </footer>

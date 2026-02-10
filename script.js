@@ -1,5 +1,5 @@
 /* ============================================
-   The Ember Roast — JavaScript
+   THE EMBER ROAST — BRUTALIST EDITION JS
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -62,13 +62,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     counters.forEach(counter => {
       const target = parseInt(counter.dataset.target, 10);
-      const duration = 1800;
+      const duration = 1200;
       const start = performance.now();
 
       const step = (now) => {
         const elapsed = now - start;
         const progress = Math.min(elapsed / duration, 1);
-        // Ease-out cubic
         const eased = 1 - Math.pow(1 - progress, 3);
         const current = Math.round(eased * target);
 
@@ -113,11 +112,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const fadeObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        // Stagger children slightly
         const siblings = Array.from(entry.target.parentElement.children)
           .filter(c => c.classList.contains('fade-in'));
         const index = siblings.indexOf(entry.target);
-        const delay = index * 80;
+        const delay = index * 60;
 
         setTimeout(() => {
           entry.target.classList.add('visible');
@@ -139,10 +137,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const btn = contactForm.querySelector('button[type="submit"]');
     const originalContent = btn.innerHTML;
-    btn.innerHTML = '<span>Sending...</span>';
+    btn.innerHTML = '<span>TRANSMITTING...</span>';
     btn.disabled = true;
 
-    // Simulate submission
     setTimeout(() => {
       btn.innerHTML = originalContent;
       btn.disabled = false;
@@ -163,7 +160,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btn = newsletterForm.querySelector('button');
     const originalHTML = btn.innerHTML;
 
-    btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>';
+    btn.textContent = 'OK';
     input.value = '';
 
     setTimeout(() => {
@@ -171,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 2500);
   });
 
-  // --- Smooth scroll for anchor links (fallback) ---
+  // --- Smooth scroll for anchor links ---
   document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', (e) => {
       const targetId = link.getAttribute('href');
@@ -185,5 +182,12 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // --- Duplicate marquee content for seamless loop ---
+  const marqueeTrack = document.querySelector('.marquee-track');
+  if (marqueeTrack) {
+    const content = marqueeTrack.innerHTML;
+    marqueeTrack.innerHTML = content + content;
+  }
 
 });
